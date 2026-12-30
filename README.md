@@ -10,4 +10,4 @@ Static site hosted on Vercel, linked to this repository. Production branch: main
 
 Sections: News, Fighters, Fights, Training, Techniques, Equipment, Learn, History.
 
-Editorial rule: no fabricated news, fight schedules, fighter records, prices, ratings or reviews. Verified information only.
+Editorial rule: no fabricated news, fight schedules, fighter records, prices, ratings or reviews. Verified information only. Photos via Pexels.
