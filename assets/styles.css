@@ -289,3 +289,86 @@ form.stack .btn{justify-self:start;min-width:min(240px,100%)}
 @media(max-width:400px){.burger-label{display:none}.logo{font-size:16px}.logo svg{width:32px;height:32px}.bar{padding:10px 12px;gap:8px}}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.ticker-track{flex-wrap:wrap;width:auto}.hero-bg img{transform:none}}
+
+/* ===== pro animation system ===== */
+:root{--ease-pro:cubic-bezier(.22,1,.36,1)}
+/* scroll reveal (JS adds .reveal-pending only when IO supported and motion allowed;
+   above-fold elements are never hidden, so no-JS / no-IO stays fully visible) */
+body .reveal-pending{opacity:0;transform:translateY(28px);transition:opacity .85s var(--ease-pro),transform .85s var(--ease-pro),box-shadow .55s var(--ease-pro),border-color .4s ease}
+body .reveal-pending.in{opacity:1;transform:none}
+@media(max-width:760px){body .reveal-pending{transform:translateY(16px);transition-duration:.65s}body .reveal-pending.in{transform:none}}
+/* image fade-in */
+@keyframes imgFade{from{opacity:.25}to{opacity:1}}
+.thumbwrap img,.featured img,.hero-mini img,.mega-thumb img{animation:imgFade .7s ease both}
+html.js-anim .thumbwrap img,html.js-anim .featured img,html.js-anim .hero-mini img,html.js-anim .mega-thumb img{animation:none;opacity:0;transition:opacity .65s ease,transform .8s var(--ease-pro)}
+html.js-anim img.loaded{opacity:1}
+/* card hover pro (pointer devices only, no sticky touch hover) */
+.card{transition:transform .55s var(--ease-pro),box-shadow .55s var(--ease-pro),border-color .4s ease}
+.card h3 a{transition:color .3s ease}
+.thumbwrap img{transition:transform .8s var(--ease-pro)}
+.card a.more::after{content:"\203A";margin-left:8px;font-size:20px;line-height:1;transition:transform .3s var(--ease-pro)}
+.card a.more:hover::after{transform:translateX(4px)}
+@media(hover:hover) and (pointer:fine){
+.card:hover{transform:translateY(-8px);will-change:transform;border-color:rgba(213,163,59,.75);box-shadow:0 28px 52px rgba(16,18,20,.20),0 10px 24px rgba(213,163,59,.20),0 4px 10px rgba(217,39,46,.10)}
+.dark .card:hover{box-shadow:0 28px 56px rgba(0,0,0,.55),0 10px 28px rgba(213,163,59,.28)}
+.card:hover .thumbwrap img{transform:scale(1.08)}
+.card:hover h3 a{color:#b51d23}
+.dark .card:hover h3 a{color:var(--gold)}
+.hero-mini:hover{box-shadow:0 22px 44px rgba(0,0,0,.45),0 8px 22px rgba(213,163,59,.22)}
+.hero-mini:hover img{transform:scale(1.05)}
+}
+.hero-mini img{transition:transform .6s var(--ease-pro)}
+/* button shine sweep + glow */
+.btn,.card a.more,.newsletter-btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::before,.card a.more::before,.newsletter-btn::before{content:"";position:absolute;top:0;bottom:0;left:0;width:55%;z-index:1;pointer-events:none;background:linear-gradient(105deg,transparent,rgba(255,255,255,.42),transparent);transform:translateX(-180%) skewX(-18deg);transition:transform .75s var(--ease-pro)}
+.btn:hover::before,.card a.more:hover::before,.newsletter-btn:hover::before{transform:translateX(320%) skewX(-18deg)}
+nav.main a.top:hover,nav.main a.top:focus-visible{text-shadow:0 0 18px rgba(213,163,59,.65)}
+nav.main a.top:hover .chev{filter:drop-shadow(0 0 6px rgba(213,163,59,.9))}
+.hero-chips a:hover{box-shadow:0 12px 26px rgba(0,0,0,.35),0 4px 14px rgba(213,163,59,.30)}
+/* footer + aside link underline slide */
+footer .foot a{position:relative;width:fit-content;transition:color .25s ease,transform .25s ease}
+footer .foot a::after{content:"";position:absolute;left:0;bottom:3px;height:2px;width:100%;border-radius:2px;background:linear-gradient(90deg,var(--gold),var(--red));transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease-pro)}
+footer .foot a:hover{transform:translateX(3px)}
+footer .foot a:hover::after{transform:scaleX(1)}
+aside a{transition:color .25s ease,transform .25s ease}
+aside a:hover{transform:translateX(4px)}
+/* hero extra pro */
+.hero-crazy h1 em{display:inline-block;position:relative}
+.hero-crazy h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.01em;height:.075em;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--red));transform:scaleX(0);transform-origin:left;animation:goldSweep .9s var(--ease-pro) .75s both;box-shadow:0 4px 18px rgba(213,163,59,.55)}
+@keyframes goldSweep{to{transform:scaleX(1)}}
+.hero-cards .hero-mini{animation:rise .85s var(--ease-pro) both}
+.hero-cards .hero-mini:nth-child(1){animation-delay:.55s}
+.hero-cards .hero-mini:nth-child(2){animation-delay:.68s}
+.hero-cards .hero-mini:nth-child(3){animation-delay:.81s}
+@media(hover:hover) and (min-width:1025px){
+.hero-chips a{animation:chipFloat 5.5s ease-in-out infinite alternate}
+.hero-chips a:nth-child(2){animation-delay:.7s}.hero-chips a:nth-child(3){animation-delay:1.4s}
+.hero-chips a:nth-child(4){animation-delay:2.1s}.hero-chips a:nth-child(5){animation-delay:2.8s}
+.hero-chips a:hover{animation-play-state:paused}
+.scroll-cue{animation:cueBounce 2.4s ease-in-out infinite}
+}
+@keyframes chipFloat{from{transform:translateY(0)}to{transform:translateY(-4px)}}
+@keyframes cueBounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+/* pagehead / article */
+.featured img{transition:transform .9s var(--ease-pro)}
+@media(hover:hover) and (pointer:fine){.featured:hover img{transform:scale(1.05)}}
+.callout{transition:transform .4s var(--ease-pro),box-shadow .4s ease}
+@media(hover:hover) and (pointer:fine){.callout:hover{transform:translateX(4px);box-shadow:0 14px 30px rgba(16,18,20,.12)}}
+/* micro-interactions */
+@keyframes drawerIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+.drawer.open{animation:drawerIn .38s var(--ease-pro) both}
+@keyframes searchIn{from{opacity:0;transform:scale(.985) translateY(-6px)}to{opacity:1;transform:none}}
+.searchbox.open{animation:searchIn .34s var(--ease-pro) both;transform-origin:top center}
+.announce{transition:opacity .3s ease,transform .3s ease}
+.announce.dismissing{opacity:0;transform:translateY(-100%)}
+input,select,textarea{transition:border-color .25s ease,box-shadow .25s ease}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(213,163,59,.28),0 8px 20px rgba(16,18,20,.08)}
+@keyframes cardPop{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+.card.reveal-pop{animation:cardPop .5s var(--ease-pro) both}
+[data-fighter]{transition:opacity .35s ease,transform .35s var(--ease-pro)}
+@media(max-width:760px){.btn:hover,button.btn:hover{transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){
+.reveal-pending{opacity:1!important;transform:none!important}
+.btn::before,.card a.more::before,.newsletter-btn::before{display:none}
+.hero-crazy h1 em::after{transform:scaleX(1)}
+}
