@@ -1,5 +1,85 @@
 [
  {
+  "title": "Boxing Rankings Explained: Sanctioning Bodies and Mandatory Challengers",
+  "url": "/news/boxing-rankings-explained/",
+  "category": "News",
+  "description": "How boxing rankings work: the four sanctioning bodies, top-15 contender lists, eliminators, mandatory challengers, purse bids and why rankings differ.",
+  "image": "https://images.pexels.com/photos/9944632/pexels-photo-9944632.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxing gloves and training equipment"
+ },
+ {
+  "title": "Boxing Styles Explained: Outboxer, Pressure Fighter, Counterpuncher and Brawler",
+  "url": "/fighters/boxing-styles-explained/",
+  "category": "Fighters",
+  "description": "The main boxing styles explained: outboxer, pressure fighter or swarmer, counterpuncher, brawler or slugger and boxer-puncher, with strengths, weaknesses and match-ups.",
+  "image": "https://images.pexels.com/photos/5750822/pexels-photo-5750822.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxer working on technique with a coach"
+ },
+ {
+  "title": "What Happens If a Boxer Misses Weight Before a Fight?",
+  "url": "/fights/what-happens-if-a-boxer-misses-weight/",
+  "category": "Fights",
+  "description": "Missing weight in boxing explained: extra time on the scale, title consequences for champion and challenger, catchweights, purse penalties and when fights are cancelled.",
+  "image": "https://images.pexels.com/photos/6296108/pexels-photo-6296108.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxing gym training and conditioning"
+ },
+ {
+  "title": "How to Punch Harder in Boxing: Technique Fixes That Add Real Power",
+  "url": "/training/how-to-punch-harder/",
+  "category": "Training",
+  "description": "How to punch harder with technique: ground drive, hip rotation, staying relaxed until impact, balance, accuracy and drills that build real punching power safely.",
+  "image": "https://images.pexels.com/photos/4761597/pexels-photo-4761597.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxer hitting a heavy bag in a gym"
+ },
+ {
+  "title": "How to Slip Punches: Head Movement Drills for Beginners",
+  "url": "/techniques/how-to-slip-punches/",
+  "category": "Techniques",
+  "description": "Learn to slip punches with correct mechanics: slip inside and outside the jab, keep balance and guard, counter after the slip, and beginner head movement drills.",
+  "image": "https://images.pexels.com/photos/6295871/pexels-photo-6295871.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxing training session in a ring"
+ },
+ {
+  "title": "What Oz Boxing Gloves Should a Beginner Get? Size by Body Weight and Use",
+  "url": "/equipment/what-oz-boxing-gloves-beginner/",
+  "category": "Equipment",
+  "description": "What oz boxing gloves a beginner should get: 12, 14 or 16 oz by body weight, bag and pad work versus sparring, hand fit, wraps and gym rules explained.",
+  "image": "https://images.pexels.com/photos/6296062/pexels-photo-6296062.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Fighter practising punches on pads"
+ },
+ {
+  "title": "How Many Rounds Is a Professional Boxing Match? Amateur Rounds Explained",
+  "url": "/learn/how-many-rounds-boxing-match/",
+  "category": "Learn",
+  "description": "How many rounds in a boxing match: professional bouts from 4 to 12 rounds, title fights, women's formats, amateur and Olympic 3 rounds, and round lengths.",
+  "image": "https://images.pexels.com/photos/4753889/pexels-photo-4753889.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxer wrapping hands before training"
+ },
+ {
+  "title": "Queensberry Rules Explained: How Modern Boxing Rules Were Created",
+  "url": "/boxing-history/queensberry-rules-explained/",
+  "category": "History",
+  "description": "The Queensberry Rules explained: John Graham Chambers, the 9th Marquess of Queensberry, gloves, 3-minute rounds, the 10-count and how modern boxing began.",
+  "image": "https://images.pexels.com/photos/8611260/pexels-photo-8611260.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxer hitting a heavy bag in a gym"
+ },
+ {
+  "title": "Beginner Boxing Workout Plan: A Simple 3-Day Weekly Schedule",
+  "url": "/training/beginner-boxing-workout-plan/",
+  "category": "Training",
+  "description": "A beginner boxing workout plan with 3 sessions a week: warm-up, footwork, shadow boxing, bag rounds, conditioning, rest days and safe 4-week progression.",
+  "image": "https://images.pexels.com/photos/6720440/pexels-photo-6720440.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxing gloves and training equipment"
+ },
+ {
+  "title": "Best Boxing Combinations for Beginners: 5 Combos to Learn First",
+  "url": "/techniques/best-boxing-combinations-beginners/",
+  "category": "Techniques",
+  "description": "The best beginner boxing combinations: jab-cross, double jab-cross, jab-cross-hook, jab to body and cross-hook, with mechanics, exits and drilling advice.",
+  "image": "https://images.pexels.com/photos/6296118/pexels-photo-6296118.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxer in guard position during a workout"
+ },
+ {
   "title": "How Championship Boxing Works",
   "url": "/news/how-championship-boxing-works/",
   "category": "News",
