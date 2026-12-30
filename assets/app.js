@@ -8,6 +8,11 @@ document.addEventListener('DOMContentLoaded',function(){
   function set(v){a.setAttribute('aria-expanded',v);it.classList.toggle('open',v);}
   it.addEventListener('mouseenter',function(){set(true);});it.addEventListener('mouseleave',function(){set(false);});
   it.addEventListener('focusin',function(){set(true);});it.addEventListener('focusout',function(){if(!it.contains(document.activeElement))set(false);});});
+ var heroBg=document.querySelector('.hero-bg');
+ if(heroBg&&window.matchMedia('(min-width:1025px)').matches&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  var ticking=false;
+  window.addEventListener('scroll',function(){if(ticking)return;ticking=true;requestAnimationFrame(function(){
+   var y=Math.min(window.scrollY,900);heroBg.style.transform='translateY('+(y*0.16)+'px)';ticking=false;});},{passive:true});}
  var sBtn=document.getElementById('search-toggle');var sBox=document.getElementById('searchbox');
  if(sBtn&&sBox){sBtn.addEventListener('click',function(){var open=sBox.classList.toggle('open');sBtn.setAttribute('aria-expanded',open);var i=sBox.querySelector('input');if(open&&i)i.focus();});}
  document.querySelectorAll('form[data-honest]').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();var n=f.querySelector('.form-result');if(n){n.hidden=false;n.textContent=f.getAttribute('data-honest');}});});
@@ -22,6 +27,6 @@ document.addEventListener('DOMContentLoaded',function(){
   fetch('/search-index.json').then(function(r){return r.json();}).then(function(index){
    function run(){var q=sq.value.trim().toLowerCase();if(!q){results.innerHTML='<p>Type a word such as jab, gloves, Ali or scoring.</p>';return;}
     var hits=index.filter(function(x){return (x.title+' '+x.category+' '+x.description).toLowerCase().indexOf(q)>-1;});
-    results.innerHTML=hits.length?hits.map(function(x){return '<article class="card"><a class="thumbwrap" href="'+x.url+'"><img src="'+x.image+'" alt="'+x.alt+'" loading="lazy" width="800" height="500"></a><div class="pad"><p class="tag">'+x.category+'</p><h3><a href="'+x.url+'">'+x.title+'</a></h3><p>'+x.description+'</p></div></article>';}).join(''):'<div class="empty"><h3>No results found</h3><p>Try a shorter word, or browse Training, Techniques and Learn from the menu.</p></div>';}
+    results.innerHTML=hits.length?hits.map(function(x){return '<article class="card"><a class="thumbwrap" href="'+x.url+'"><img src="'+x.image+'" alt="'+x.alt+'" loading="lazy" width="800" height="500"></a><div class="pad"><p class="tag">'+x.category+'</p><h3><a href="'+x.url+'">'+x.title+'</a></h3><p class="excerpt">'+x.description+'</p><a class="more" href="'+x.url+'">See More</a></div></article>';}).join(''):'<div class="empty"><h3>No results found</h3><p>Try a shorter word, or browse Training, Techniques and Learn from the menu.</p></div>';}
    sq.addEventListener('input',run);run();}).catch(function(){results.innerHTML='<p>Search index could not be loaded. Please browse the menu categories.</p>';});}
 });
