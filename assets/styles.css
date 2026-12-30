@@ -55,6 +55,19 @@ h2.sec{font-size:clamp(28px,4vw,42px);line-height:1.12;margin-bottom:12px}
 .article h2{font-size:30px;margin:34px 0 12px;line-height:1.2}.article h3{font-size:22px;margin:24px 0 8px}
 .article p{margin:0 0 16px}.article ul,.article ol{margin:0 0 18px 24px}.article li{margin-bottom:8px}
 .callout{background:#fff;border-left:5px solid var(--gold);padding:20px 22px;border-radius:0 14px 14px 0;margin:24px 0}
+.toc-box{background:#fff;border:1px solid #e3e3de;border-radius:16px;margin:24px 0;overflow:hidden}
+.toc-summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 22px;cursor:pointer;list-style:none;min-height:44px;font-weight:900}
+.toc-summary::-webkit-details-marker{display:none}
+.toc-summary:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.toc-arrow{color:var(--red);font-size:18px;line-height:1;transition:transform .2s ease}
+.toc-details[open] .toc-arrow{transform:rotate(180deg)}
+.toc-list{margin:0 22px 18px 40px}
+.toc-list li{margin-bottom:6px}
+.toc-list ul{margin:6px 0 6px 20px}
+.toc-list a{text-decoration:none;font-weight:600}
+.toc-list a:hover{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.article h2[id],.article h3[id]{scroll-margin-top:110px}
+@media(prefers-reduced-motion:reduce){.toc-arrow{transition:none}}
 aside .box{background:#fff;border:1px solid #e3e3de;border-radius:16px;padding:22px;margin-bottom:18px}
 aside a{display:block;padding:7px 0;font-weight:700;text-decoration:none}aside a:hover{color:var(--red)}
 table{width:100%;border-collapse:collapse;background:#fff;margin:18px 0}th,td{padding:12px;border:1px solid #e0e0da;text-align:left}th{background:var(--dark);color:#fff}
