@@ -3,7 +3,15 @@ document.addEventListener('DOMContentLoaded',function(){
  var ann=document.getElementById('announce');var close=document.getElementById('announce-close');
  if(close&&ann){close.addEventListener('click',function(){ann.remove();});}
  var burger=document.getElementById('burger');var drawer=document.getElementById('drawer');
- if(burger&&drawer){burger.addEventListener('click',function(){var open=drawer.classList.toggle('open');burger.setAttribute('aria-expanded',open);});}
+ if(burger&&drawer){function setDrawer(open){drawer.classList.toggle('open',open);burger.classList.toggle('open',open);burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'Close menu':'Open menu');document.body.classList.toggle('drawer-open',open);}
+  burger.addEventListener('click',function(){setDrawer(!drawer.classList.contains('open'));});
+  drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setDrawer(false);});});
+  document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){setDrawer(false);}});}
+ var header=document.querySelector('header.site');
+ if(header){var hTick=false;window.addEventListener('scroll',function(){if(hTick)return;hTick=true;requestAnimationFrame(function(){header.classList.toggle('scrolled',window.scrollY>40);hTick=false;});},{passive:true});}
+ var backTop=document.getElementById('back-top');
+ if(backTop){window.addEventListener('scroll',function(){backTop.classList.toggle('show',window.scrollY>600);},{passive:true});
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});}
  document.querySelectorAll('nav.main .item').forEach(function(it){var a=it.querySelector('a.top');if(!a||!it.querySelector('.mega'))return;
   function set(v){a.setAttribute('aria-expanded',v);it.classList.toggle('open',v);}
   it.addEventListener('mouseenter',function(){set(true);});it.addEventListener('mouseleave',function(){set(false);});
