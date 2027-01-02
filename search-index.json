@@ -240,6 +240,86 @@
   "alt": "Boxing training photograph, for the Jack Johnson 1908 history"
  },
  {
+  "title": "Boxing Interim Title Explained: Why Temporary Champions Exist",
+  "url": "/news/boxing-interim-title-explained/",
+  "category": "News",
+  "description": "What an interim boxing title is, when sanctioning bodies create one, what happens when the full champion returns and how interim champions get promoted.",
+  "image": "https://images.pexels.com/photos/13809308/pexels-photo-13809308.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxer in a ring wearing gloves, for the interim title explainer"
+ },
+ {
+  "title": "What Is a Journeyman Boxer? The Test Every Prospect Must Pass",
+  "url": "/fighters/what-is-a-journeyman-boxer/",
+  "category": "Fighters",
+  "description": "What a journeyman boxer is, how journeymen differ from gatekeepers, why their records mislead and why honest matchmaking and medical licensing matter.",
+  "image": "https://images.pexels.com/photos/19406290/pexels-photo-19406290.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Fighter putting on gloves, for the journeyman boxer explainer"
+ },
+ {
+  "title": "Hagler vs Leonard 1987: The Super Fight and the Split Decision",
+  "url": "/fights/hagler-vs-leonard-1987-super-fight/",
+  "category": "Fights",
+  "description": "Marvelous Marvin Hagler versus Sugar Ray Leonard, 6 April 1987 in Las Vegas: the comeback, the 12-round split decision, the scorecards and why no rematch happened.",
+  "image": "https://images.pexels.com/photos/4752834/pexels-photo-4752834.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Young boxer training in an indoor ring, for the Hagler versus Leonard 1987 history"
+ },
+ {
+  "title": "Tyson vs Douglas 1990: The Tokyo Upset That Shook Heavyweight Boxing",
+  "url": "/fights/tyson-vs-douglas-1990-tokyo-upset/",
+  "category": "Fights",
+  "description": "Mike Tyson versus James Buster Douglas, 11 February 1990 at Tokyo Dome: the 42-to-1 upset, the eighth-round knockdown, the long count argument and the tenth-round knockout.",
+  "image": "https://images.pexels.com/photos/17802683/pexels-photo-17802683.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Two boxers training in a gym, for the Tyson versus Douglas 1990 history"
+ },
+ {
+  "title": "Boxing Roadwork: A Beginner Running Guide for Fighters",
+  "url": "/training/boxing-roadwork-running-guide/",
+  "category": "Training",
+  "description": "How to build boxing roadwork safely: easy aerobic running, walk-run starts, weekly progression, intervals after a base, shoes, surfaces and warning signs.",
+  "image": "https://images.pexels.com/photos/8744817/pexels-photo-8744817.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxer resting with pads in a ring, for the roadwork running guide"
+ },
+ {
+  "title": "How to Feint in Boxing: Make Them React, Then Punish It",
+  "url": "/techniques/how-to-feint-in-boxing/",
+  "category": "Techniques",
+  "description": "How boxing feints work: jab feints, shoulder feints, step feints and body feints, reading the reaction, common mistakes and safe drills with a coach.",
+  "image": "https://images.pexels.com/photos/1544774/pexels-photo-1544774.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Woman boxing with a trainer, for the feinting technique guide"
+ },
+ {
+  "title": "Speed Bag vs Double-End Bag: Which One Should You Train On?",
+  "url": "/equipment/speed-bag-vs-double-end-bag/",
+  "category": "Equipment",
+  "description": "Speed bag versus double-end bag compared: rhythm and shoulder endurance against accuracy, timing and head movement, plus mounting, noise and space.",
+  "image": "https://images.pexels.com/photos/8612588/pexels-photo-8612588.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxing training photograph, for the speed bag versus double-end bag comparison"
+ },
+ {
+  "title": "Boxing Technical Decision Explained: Accidental Fouls and Scorecards",
+  "url": "/learn/boxing-technical-decision-explained/",
+  "category": "Learn",
+  "description": "What a technical decision is in boxing: accidental head clashes, the four-round rule, technical draws, intentional fouls and US and UK practice labelled.",
+  "image": "https://images.pexels.com/photos/8745207/pexels-photo-8745207.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxing training photograph, for the technical decision rules explainer"
+ },
+ {
+  "title": "Joe Louis vs Max Schmeling 1938: The One-Round Rematch",
+  "url": "/boxing-history/joe-louis-vs-max-schmeling-1938-rematch/",
+  "category": "History",
+  "description": "Joe Louis versus Max Schmeling rematch, 22 June 1938 at Yankee Stadium: three knockdowns, a first-round knockout at 2:04 and the history around the fight.",
+  "image": "https://images.pexels.com/photos/6456223/pexels-photo-6456223.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Boxer adjusting gloves, for the Joe Louis versus Max Schmeling 1938 history"
+ },
+ {
+  "title": "Women's Boxing Olympic Debut: London 2012 and Nicola Adams",
+  "url": "/boxing-history/womens-boxing-olympic-debut-london-2012/",
+  "category": "History",
+  "description": "Women's boxing became an Olympic medal sport at London 2012: three weight classes at ExCeL, Nicola Adams beating Ren Cancan 16-7, Katie Taylor and Claressa Shields.",
+  "image": "https://images.pexels.com/photos/6551186/pexels-photo-6551186.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "alt": "Female boxer preparing a punch in a gym, for the London 2012 Olympic debut history"
+ },
+ {
   "title": "How Championship Boxing Works",
   "url": "/news/how-championship-boxing-works/",
   "category": "News",
