@@ -66,7 +66,7 @@ h2.sec{font-size:clamp(28px,4vw,42px);line-height:1.12;margin-bottom:12px}
 .toc-list ul{margin:6px 0 6px 20px}
 .toc-list a{text-decoration:none;font-weight:600}
 .toc-list a:hover{color:var(--red);text-decoration:underline;text-underline-offset:3px}
-.article h2[id],.article h3[id]{scroll-margin-top:110px}
+.article h2[id],.article h3[id],.faq-item[id]{scroll-margin-top:110px}
 @media(prefers-reduced-motion:reduce){.toc-arrow{transition:none}}
 aside .box{background:#fff;border:1px solid #e3e3de;border-radius:16px;padding:22px;margin-bottom:18px}
 aside a{display:block;padding:7px 0;font-weight:700;text-decoration:none}aside a:hover{color:var(--red)}
